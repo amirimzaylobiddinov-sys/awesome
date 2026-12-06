@@ -1,1 +1,3 @@
 .netlify/
+node_modules/
+site/identity.bundle.js
